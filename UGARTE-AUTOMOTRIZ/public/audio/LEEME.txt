@@ -1,0 +1,2 @@
+Coloca aquí el archivo de audio autorizado con el nombre exacto: el-bandolero.mp3
+El reproductor ya está preparado en la página de inicio. Debes tener permiso para usar el archivo de música.
